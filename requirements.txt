@@ -1,0 +1,19 @@
+# core
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+soundfile
+pyarrow
+huggingface_hub
+
+# YAMNet feature extraction (CPU on Windows)
+tensorflow
+tensorflow-hub
+tf_keras
+setuptools<81        # tensorflow_hub still imports pkg_resources
+
+# PyTorch heads + wav2vec2 (install torch with CUDA from pytorch.org for GPU)
+torch
+transformers

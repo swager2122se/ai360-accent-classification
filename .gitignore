@@ -1,0 +1,23 @@
+# data, features and caches (recreated by the scripts, ~14 GB)
+globe_v3/
+globe_sample/
+models/
+*.npy
+*.npz
+*.flac
+*.wav
+*.parquet
+
+# python / env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
